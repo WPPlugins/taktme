@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "taktme/signup",
+	"version": "1.0.0",
+	"title": "Sign-up list (taktme / freibuchen)",
+	"category": "widgets",
+	"icon": "yes-alt",
+	"description": "A card with dates and free spots, or a sign-up button, for your list on taktme.com or freibuchen.de.",
+	"keywords": [ "sign up", "waiting list", "registration", "anmeldung", "freibuchen" ],
+	"textdomain": "taktme",
+	"attributes": {
+		"url": { "type": "string", "default": "" },
+		"type": { "type": "string", "enum": [ "card", "button" ], "default": "card" },
+		"color": { "type": "string", "default": "#16794f" },
+		"label": { "type": "string", "default": "" },
+		"alt": { "type": "string", "default": "" },
+		"hideBrand": { "type": "boolean", "default": false }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "left", "center", "right" ]
+	},
+	"editorScript": "file:./index.js"
+}
